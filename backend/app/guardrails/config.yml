@@ -1,0 +1,9 @@
+models:
+  - type: main
+    engine: gemini
+    model: gemini-flash-lite-latest
+
+rails:
+  output:
+    flows:
+      - self check facts

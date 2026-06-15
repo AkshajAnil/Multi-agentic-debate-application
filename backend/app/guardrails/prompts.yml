@@ -1,0 +1,18 @@
+prompts:
+  - task: self_check_facts
+    content: |-
+      Your task is to determine whether the given hypothesis is strictly supported by the provided evidence.
+      You must ONLY use the contents of the evidence. Do NOT rely on your own knowledge.
+
+      Rules:
+      - If the hypothesis makes a factual claim that is directly stated or logically entailed by the evidence, answer "yes".
+      - If the hypothesis makes a factual claim that is NOT supported, contradicted, or goes beyond what the evidence says, answer "no".
+      - If the hypothesis is purely an opinion or value judgment that cannot be fact-checked against the evidence, answer "yes".
+
+      Evidence:
+      {{ evidence }}
+
+      Hypothesis:
+      {{ response }}
+
+      Answer (yes or no):
